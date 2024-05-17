@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     outline: 0;
+    
 }
 
 @font-face {
@@ -14,23 +15,15 @@
 }
 
 body{
-
     height: 100%;
     width: 100%;
     overflow: hidden;
     font-family: font;
-   
-  
-}
-
-.videoo{
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: auto;
+    background: black;
     z-index: -100;
 }
+
+
 
 .section1{
     display: flex;
