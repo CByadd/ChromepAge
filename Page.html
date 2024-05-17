@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+    
+
+
+
+    <section class="section1" id="sectioncon1">
+        <h1>Design</h1>
+
+        <div class="contsec1-1" id="itemcon1"></div>
+
+        <div class="contsec1-2" id="itemcon2">
+
+           <button id="addShortcutBtn">+</button>
+           <button id="toggleDeleteBtn" class="Deletebtn"></button>
+
+        </div>
+    </section>
+
+    <div id="myModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="form-container">
+                <input type="text" id="nameInput" placeholder="Shortcut Name">
+                <input type="text" id="urlInput" placeholder="Shortcut URL">
+                <input type="file" id="iconInput" accept="image/*">
+                <button onclick="addShortcut()">Add Shortcut</button>
+            </div>
+        </div>
+    </div>
+
+
+
+    <section class="section2" id="sectioncon2">
+        <div class="shortcutdef">
+            <a href="https://www.youtube.com/" class="youtube"></a>
+        </div>
+        <div class="shortcutdef">
+            <a href="https://chat.openai.com/" class="openai"></a>
+        </div>
+        <div class="shortcutdef">
+            <a href="https://www.blackbox.ai/" class="blackbox"></a>
+        </div>
+        <div class="shortcutdef">
+            <a href="https://chat.openai.com/" class="openai"></a>
+        </div>
+        <div class="shortcutdef">
+            <a href="https://chat.openai.com/" class="openai"></a>
+        </div>
+    </section>
+
+
+    <section class="section3" id="sectioncon3">
+        <h1>Coding</h1>
+
+
+        
+        <div class="contsec1-1" id="itemcon3-1"></div>
+
+        <div class="contsec1-2 rigth" id="itemcon3-2">
+
+           <button id="addShortcutBtn1">+</button>
+           <button id="toggleDeleteBtn1" class="Deletebtn"></button>
+
+        </div>
+
+
+
+    </section>
+
+
+
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,333 @@
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+}
+
+
+body{
+
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+
+
+.section1{
+    display: flex;
+    
+    position: absolute;
+    top: 20%;
+    left: -21.5dvw;
+    height: 60%;
+    width: 22dvw;
+    background: red;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: ease-in-out .4s;
+    border-radius: 10px;
+    opacity: .1;
+}
+.section1:hover{
+    left: 0;
+    opacity: 1;
+}
+.section1:not(:hover) {
+    transition-delay: 2s; 
+  }
+
+
+
+.section2{
+    display: flex;
+    position: absolute;
+    bottom: 1%;
+    left: 30%;
+    height: 10dvh;
+    width: 40%;
+    background: blue;
+    border-radius: 10px;
+    transition: ease-in-out;
+    animation: app .6s ;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 10px;
+
+    
+}
+
+.shortcutdef{
+    height: 3.5rem;
+    width: 4.5rem;
+    background: lightblue;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 10px;
+
+}
+
+.youtube{
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTowJjFW22_21ogdZ9nauAIrOeNsODULE319wj_6iFeQA&s);
+    height: 100%;
+    width: 100%;
+    display: flex;
+    background-position: center;
+    background-size: cover;
+    background-size: 80%;
+    background-repeat: no-repeat;
+    background-color: white;
+
+}
+
+.openai{
+    background: url(https://static.vecteezy.com/system/resources/previews/022/227/364/non_2x/openai-chatgpt-logo-icon-free-png.png);
+    height: 100%;
+    width: 100%;
+    display: flex;
+    background-position: center;
+    background-size: cover;
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-color: white;
+}
+
+.blackbox{
+    background: url(https://digino.org/wp-content/uploads/2023/12/blackbox-ai-logo.png);
+    height: 100%;
+    width: 100%;
+    display: flex;
+    background-position: center;
+    background-size: cover;
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-color: white;
+}
+
+@keyframes app {
+    from {bottom: -10%; opacity: 0; transform: scaleX(0);}
+  to {bottom: 1%;  opacity: 1;}
+    
+}
+.section3{
+    display: flex;
+    position: absolute;
+    
+    right: -21.5dvw;
+    /* right: 0; */
+    top: 20%;
+    height: 60vh;
+    width: 22dvw;
+    background: rgb(4, 114, 37);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: ease-in-out .4s;
+    border-radius: 10px;
+    opacity: .1;
+}
+
+.section3:hover{
+    right: 0;
+    opacity: 1;
+}
+.section3:not(:hover) {
+    transition-delay: 2s; 
+  }
+
+ 
+
+.contsec1-1{
+    background: violet;
+    width: max-content;
+    height: 90%;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(3,1fr);
+    overflow-y: scroll;
+}
+
+.contsec1-1::-webkit-scrollbar{
+    display: none;
+}
+
+.contsec1-2{
+    background: orange;
+    width: 90%;
+    height: 10%;
+    display: flex;
+    gap: 10px;
+    justify-content: end;
+    align-items: center;
+}
+
+
+
+.contsec1-2 button{
+    background-color: rgb(0, 0, 0);
+    color: white;
+    outline: none;
+    border: none;
+    height: 1.5rem;
+    width: 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: ease-in-out .3s;
+    display: flex;
+    position: relative;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.Deletebtn{
+    
+    height: 1.5rem;
+    width: 1.5rem;
+    background-image: url(dust\ \(1\).svg);
+    background-size: 80%;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: ease-in-out .1s;
+ }
+
+ .active{
+    background-image: url(dust\ \(2\).svg);
+    background-size: 80%;
+    background-repeat: no-repeat;
+    background-position: center;
+ }
+
+
+.contsec1-2 button:hover{
+    scale: 1.1;
+    filter: invert(100%);
+}
+
+
+.contsec1-2 button:nth-child(2){
+    margin-right: 10px;
+}
+
+.rigth{
+    justify-content: start;
+}
+
+.rigth button:nth-child(1){
+    margin-left: 10px;
+}
+
+.shortcut {
+    
+  
+    display: flex;
+    flex-direction: column;
+
+    color: black;
+    position: relative;
+    background: blue;
+    height: 4.5rem;
+    width: 4rem;
+    padding: 5px;
+    margin: 10px;
+    margin-bottom: 0;
+    border-radius: 10px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+   
+}
+.shortcut img {
+    width: 3rem;
+    height: 3rem;
+    
+}
+
+
+
+
+.shortcut span{
+    color: red;
+    font-size:.7rem;
+    width: 95%;
+    background: black;
+    overflow: hidden;
+    flex-wrap: wrap;
+    display: flex;
+    position: relative;
+    height: 20px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgb(0,0,0);
+    background-color: rgba(0,0,0,0.4);
+}
+.modal-content {
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 400px;
+    border-radius: 10px;
+}
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+.form-container input {
+    width: calc(100% - 22px);
+    padding: 10px;
+    margin: 10px 0;
+    box-sizing: border-box;
+}
+.delete-btn {
+    position: absolute;
+    top: -5%;
+    right: -5%;
+    height: 1rem;
+    width: 1rem;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    display: none;
+   
+}
+.delete-mode .delete-btn {
+    display: block;
+}
+
+.shortcut {
+    transition: opacity 0.3s ease-in-out;
+  }
+  
+  .shortcut.fade-out {
+    opacity: 0;
+  }
+
+
+
+
+  
