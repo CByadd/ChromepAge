@@ -2,7 +2,6 @@
     margin: 0;
     padding: 0;
     outline: 0;
-    
 }
 
 @font-face {
@@ -15,15 +14,28 @@
 }
 
 body{
+
     height: 100%;
     width: 100%;
     overflow: hidden;
     font-family: font;
     background: black;
-    z-index: -100;
+
+   
+  
 }
 
 
+
+.videoo{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    z-index: -100;
+    pointer-events: none;
+}
 
 .section1{
     display: flex;
@@ -46,6 +58,7 @@ border: 1px solid rgba(0, 0, 0, 0.3);
     transition: ease-in-out .4s;
     border-radius: 10px;
     opacity: .1;
+    overflow: hidden;
 }
 .section1:hover{
     left: 0;
@@ -57,11 +70,12 @@ border: 1px solid rgba(0, 0, 0, 0.3);
 
   .contsec1-1{
  
-    width: max-content;
+    width: 100%;
     height: 90%;
     display: grid;
     grid-template-columns: repeat(3,1fr);
     grid-template-rows: repeat(3,1fr);
+    
     overflow-y: scroll;
 }
 
@@ -97,8 +111,8 @@ border: 1px solid rgba(0, 0, 0, 0.3);
 }
 
 @keyframes app {
-    from {bottom: -10%; opacity: 0; transform: scaleX(0);}
-  to {bottom: 1%;  opacity: 1;}
+    0% {bottom: -10%; opacity: 0; transform: scaleX(0);}
+  100% {bottom: 1%;  opacity: 1;}
     
 }
 
@@ -225,7 +239,7 @@ border: 1px solid rgba(0, 0, 0, 0.3);
 
 .contsec1-2{
    
-    width: 90%;
+    width: 100%;
     height: 10%;
     display: flex;
     gap: 10px;
@@ -340,41 +354,87 @@ border: 1px solid rgba(0, 0, 0, 0.3);
     top: 0;
     width: 100%;
     height: 100%;
-    overflow: auto;
+    overflow: hidden;
     background-color: rgb(0,0,0);
     background-color: rgba(0,0,0,0.4);
+  
 }
 .modal-content {
-    background-color: #fefefe;
+    background-color: #000000;
     margin: 15% auto;
     padding: 20px;
     border: 1px solid #888;
     width: 80%;
     max-width: 400px;
     border-radius: 10px;
+    background: rgba(0, 0, 0, 0.274);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(11.4px);
+-webkit-backdrop-filter: blur(11.4px);
+border: 1px solid rgba(0, 0, 0, 0.43);
+    
 }
+
+.modal button{
+    background: rgb(255, 0, 0);
+    margin-left: 35%;
+    width: 30%;
+    height: 30px;
+    border-radius: 4px;
+    outline: none;
+    color: rgb(255, 255, 255);
+    border: 2px red solid;
+    cursor: pointer;
+
+}
+
+
+
 .close {
     color: #aaa;
     float: right;
     font-size: 28px;
     font-weight: bold;
+    transition: .2s ease-in-out;
 }
 .close:hover,
 .close:focus {
-    color: black;
+    color: rgb(255, 0, 0);
     text-decoration: none;
     cursor: pointer;
 }
-.form-container input {
+.inputhold {
     width: calc(100% - 22px);
     padding: 10px;
     margin: 10px 0;
     box-sizing: border-box;
+    background: transparent;
+    border-radius: 10px;
+    color: white;
+    border: 1px  rgba(255, 255, 255, 0.651) solid;
+   
+}
+
+.choose{
+    margin: 10px 0;
+    margin-bottom: 20px;
+    background: #0000002a;
+    border-radius: 5px;
+    color: rgba(255, 255, 255, 0.651);
+    width: 90%;
+    cursor: pointer;
+    padding: 10px;
+
+ 
+}
+.form-container input::placeholder{
+    color: rgba(255, 255, 255, 0.651);
 }
 .delete-btn {
     position: absolute;
-    top: -5%;
-    right: -5%;
+    top: 0%;
+    right: 0%;
     height: 1rem;
     width: 1rem;
     background-color: red;
@@ -383,18 +443,25 @@ border: 1px solid rgba(0, 0, 0, 0.3);
     border-radius: 10px;
     cursor: pointer;
     display: none;
+    padding: 3px;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
    
 }
 .delete-mode .delete-btn {
-    display: block;
+    display: flex;
 }
 
 .shortcut {
-    transition: opacity 0.3s ease-in-out;
+    transition: 0.3s ease-in-out;
   }
   
   .shortcut.fade-out {
     opacity: 0;
+    transform: scaleY(0);
+
   }
 
 
@@ -415,7 +482,7 @@ border: 1px solid rgba(0, 0, 0, 0.3);
 justify-content: center;
     gap: .3rem;
     align-items: center;
-    
+    pointer-events: none;
   }
 
 
@@ -432,4 +499,155 @@ justify-content: center;
     font-size: 20px;
     right: 0;
     bottom: 29%;
+  }
+
+
+
+  input[type=file]::file-selector-button {
+    /* border: 2px solid rgb(247, 0, 0); */
+    padding: .2em .4em;
+    border-radius: 5px;
+    background: red;
+    border: none;
+    padding: 5px;
+    color: rgb(255, 255, 255);
+   
+  }
+  
+ 
+  .mobile{
+    display: none;
+  }
+
+  @media only screen and (max-width: 1250px) {
+    
+    .section1 , .section2 ,.section3 , .videoo,.tme{
+        display: none;
+    }
+
+    .mobile{
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 100%;
+        height:100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 5dvh;
+        color: rgb(255, 255, 255);
+        text-align: center;
+        background: red;
+        z-index: 1000;
+        background-color:hsla(0,0%,1%,1);
+background-image:
+radial-gradient(at 40% 20%, hsla(359,53%,7%,1) 0px, transparent 50%),
+radial-gradient(at 80% 50%, hsla(340,34%,18%,1) 0px, transparent 50%),
+radial-gradient(at 0% 100%, hsla(14,21%,29%,1) 0px, transparent 50%),
+radial-gradient(at 80% 100%, hsla(240,32%,31%,1) 0px, transparent 50%),
+radial-gradient(at 0% 0%, hsla(188,37%,21%,1) 0px, transparent 50%);
+    }
+
+  }
+
+
+  .headings{
+    font-size: 1.5rem;
+    margin: 10px;
+    color: white;
+  }
+
+  .user {
+    display: flex;
+    width: max-content;
+    height: max-content;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    margin: 20px;
+    border-radius: 80px;
+    transition: all 0.3s ease-in-out;
+    opacity: 0;
+    transform: scale(0.5);
+    animation: pop-up 0.5s forwards ;
+    animation-delay: .7s;
+    text-align: start;
+    background: rgba(255, 255, 255, 0.02);
+border-radius: 50px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(5.6px);
+-webkit-backdrop-filter: blur(5.6px);
+-webkit-box-shadow: 0px 0px 206px -30px rgba(255,255,255,1);
+-moz-box-shadow: 0px 0px 206px -30px rgba(255,255,255,1);
+box-shadow: 0px 0px 206px -30px rgba(255,255,255,1);
+
+  
+}
+
+@keyframes pop-up {
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.user h2 {
+    color: white;
+    font-size: 1rem;
+    transition: opacity 0.3s ease-in-out, width 0.3s ease-in-out;
+    opacity: 0;
+    width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    animation: head 2.5s ease-in-out  ;
+    margin-right: 0;
+    animation-delay: 1s;
+    
+ 
+
+      
+    
+}
+
+.user:hover h2 {
+    opacity: 1;
+    width: 190px; /* Adjust this value as needed */
+    
+}
+
+.hovpad{
+    opacity: 1;
+    width: 190px; /* Adjust this value as needed */
+}
+
+.user img {
+    border-radius: 70px;
+    height: 100%;
+    width: 80px;
+    padding: 3px;
+    pointer-events: none;
+   
+}
+
+  @keyframes head {
+    0%{
+    opacity: 0;
+    width: 0;
+    }
+
+    30%{
+        opacity: 1;
+        width: 190px;
+        
+    }
+
+    80%{
+        opacity: 1;
+        width: 190px;
+    }
+
+    100%{
+        opacity: 0;
+        width: 0;
+    }
   }

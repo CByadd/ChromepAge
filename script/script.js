@@ -88,7 +88,7 @@ function displayShortcut(shortcut, targetId) {
             <img src="${shortcut.icon}" onerror="this.src='default-favicon.ico'">
         </a>
         <span>${shortcut.name}</span>
-        <button class="delete-btn" onclick="deleteShortcut(${shortcut.id}, '${targetId}')">X</button>
+        <button class="delete-btn" onclick="deleteShortcut(${shortcut.id}, '${targetId}')">&times;</button>
     `;
     container.appendChild(div);
 }
@@ -157,3 +157,38 @@ function starttime(){
 }
 
 starttime();
+
+document.addEventListener("DOMContentLoaded", function() {
+    const greetingElement = document.getElementById('greetings');
+    const user = "Srini";
+    const now = new Date();
+    const hours = now.getHours();
+
+    if (hours >= 0 && hours < 10) {
+        greetingElement.innerText = 'Good Morning  , Srini';
+    } else if (hours >= 10 && hours <= 15) {
+        greetingElement.innerText = 'Good Afternoon , Srini';
+    } else if (hours >= 16 && hours <= 19) {
+        greetingElement.innerText = 'Good Evening , Srini';
+    } else if (hours >= 20 && hours <= 24) {
+        greetingElement.innerText = 'Good Night , Srini';
+    }
+    else{
+        greetingElement.innerText = 'Whats the Plan, Srini'
+    }
+});
+
+
+// document.addEventListener("DOMContentLoaded", function() {
+//     const userElement = document.querySelector('.user');
+//     const head = document.getElementById('greetings');
+   
+
+//     userElement.addEventListener("mouseover", function(){
+//         head.classList.add("hovpad");
+//     }, 5000);
+
+//     userElement.addEventListener("mouseout", function(){
+//         head.classList.remove("hovpad");
+//     });
+// });

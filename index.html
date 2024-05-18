@@ -9,10 +9,14 @@
 <body>
     
 
+    <div class="user">
+        <img src="/Assets/logo.jpg" >
+        <h2 id="greetings"></h2>
+    </div>
 
 
     <section class="section1" id="sectioncon1">
-        <h1>Design</h1>
+        <h1 class="headings">Design</h1>
 
         <div class="contsec1-1" id="itemcon1"></div>
 
@@ -28,9 +32,9 @@
         <div class="modal-content">
             <span class="close">&times;</span>
             <div class="form-container">
-                <input type="text" id="nameInput" placeholder="Shortcut Name">
-                <input type="text" id="urlInput" placeholder="Shortcut URL">
-                <input type="file" id="iconInput" accept="image/*">
+                <input type="text" id="nameInput" placeholder="Shortcut Name" class="inputhold">
+                <input type="text" id="urlInput" placeholder="Shortcut URL" class="inputhold">
+                <input type="file" id="iconInput" accept="image/*" class="choose">
                 <button onclick="addShortcut()">Add Shortcut</button>
             </div>
         </div>
@@ -58,7 +62,7 @@
 
 
     <section class="section3" id="sectioncon3">
-        <h1>Coding</h1>
+        <h1 class="headings">Coding</h1>
 
 
         
@@ -75,7 +79,9 @@
 
     </section>
 
-    <div class="video"></div>
+    <img src="/Assets/wallpaper.jpeg" class="videoo"></img>
+
+    <!-- <video src="/Assets/video/red0001-1506.mp4" class="videoo" autoplay muted loop type="video/mp4"></video> -->
 
     <div class="tme" id="tme" onload="showTime()">
 
@@ -88,6 +94,9 @@
        
     
     </div>
+
+
+    <div class="mobile"><h4>Homepage is only for desktop browser</h4></div>
 
 
     <script src="/script/script.js"></script>
